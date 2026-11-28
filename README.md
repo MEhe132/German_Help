@@ -9,11 +9,11 @@
 
 | Metric | Status |
 | :--- | :--- |
-| **Current Streak** | 🔥 **12 Days** |
+| **Current Streak** | 🔥 **13 Days** |
 | **Streak Started** | Monday, 16 Nov 2026 |
-| **Last Active Date**| Friday, 27 Nov 2026 |
+| **Last Active Date**| Saturday, 28 Nov 2026 |
 | **Current Level** | A1.1 → A1.2 (Elementary) |
-| **Current Phase** | Phase 6 (A1.2 Bridge): Possessive Articles (*mein*, *dein*, *sein*), Family & Describing People |
+| **Current Phase** | Phase 6 (A1.2): Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors) |
 
 ---
 
@@ -33,7 +33,8 @@
 | **10** | **Wed, 25 Nov 2026** | **Phase 5: The Dative Case (*mit*, *zu*, *bei*) & Direction Prepositions** | ✅ Completed | [Day 10 Notes](notes/day_10_2026-11-25.md) |
 | **11** | **Thu, 26 Nov 2026** | **Phase 5: Speaking in the Past (*Perfekt* Tense with *haben* & *sein*)** | ✅ Completed | [Day 11 Notes](notes/day_11_2026-11-26.md) |
 | **12** | **Fri, 27 Nov 2026** | **Phase 6 (A1.2 Bridge): Possessive Articles (*mein*, *dein*, *sein*), Family & Describing People** | ✅ Completed | [Day 12 Notes](notes/day_12_2026-11-27.md) |
-| **13** | *Upcoming* | Phase 6 (A1.2): Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors) | ⏳ Pending | *Next Session* |
+| **13** | **Sat, 28 Nov 2026** | **Phase 6 (A1.2): Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors)** | ✅ Completed | [Day 13 Notes](notes/day_13_2026-11-28.md) |
+| **14** | *Upcoming* | Phase 6 (A1.2): Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*) | ⏳ Pending | *Next Session* |
 
 ---
 
@@ -51,7 +52,8 @@
 - [x] **Phase 5 (Part 1):** The Dative Case (*mit*, *zu*, *bei*) & Direction Prepositions
 - [x] **Phase 5 (Part 2):** Speaking in the Past (*Perfekt* Tense with *haben* & *sein*)
 - [x] **Phase 6 (A1.2 Bridge):** Possessive Articles (*mein*, *dein*, *sein*), Family & Describing People
-- [ ] **Phase 6 (Part 2):** Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors)
+- [x] **Phase 6 (Part 2):** Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors)
+- [ ] **Phase 6 (Part 3):** Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*)
 
 ---
 
@@ -73,5 +75,6 @@ German_Help/
     ├── day_10_2026-11-25.md # Day 10: The Dative Case & Direction Prepositions
     ├── day_11_2026-11-26.md # Day 11: Speaking in the Past (Perfekt Tense)
     ├── day_12_2026-11-27.md # Day 12: Possessive Articles, Family & Describing People
+    ├── day_13_2026-11-28.md # Day 13: Weather, Seasons, Clothes & Shopping
     └── ...                 # Future daily notes
 ```
