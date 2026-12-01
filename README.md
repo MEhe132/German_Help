@@ -9,11 +9,11 @@
 
 | Metric | Status |
 | :--- | :--- |
-| **Current Streak** | 🔥 **13 Days** |
+| **Current Streak** | 🔥 **14 Days** |
 | **Streak Started** | Monday, 16 Nov 2026 |
-| **Last Active Date**| Saturday, 28 Nov 2026 |
+| **Last Active Date**| Tuesday, 01 Dec 2026 |
 | **Current Level** | A1.1 → A1.2 (Elementary) |
-| **Current Phase** | Phase 6 (A1.2): Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors) |
+| **Current Phase** | Phase 6 (A1.2): Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*) |
 
 ---
 
@@ -34,7 +34,8 @@
 | **11** | **Thu, 26 Nov 2026** | **Phase 5: Speaking in the Past (*Perfekt* Tense with *haben* & *sein*)** | ✅ Completed | [Day 11 Notes](notes/day_11_2026-11-26.md) |
 | **12** | **Fri, 27 Nov 2026** | **Phase 6 (A1.2 Bridge): Possessive Articles (*mein*, *dein*, *sein*), Family & Describing People** | ✅ Completed | [Day 12 Notes](notes/day_12_2026-11-27.md) |
 | **13** | **Sat, 28 Nov 2026** | **Phase 6 (A1.2): Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors)** | ✅ Completed | [Day 13 Notes](notes/day_13_2026-11-28.md) |
-| **14** | *Upcoming* | Phase 6 (A1.2): Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*) | ⏳ Pending | *Next Session* |
+| **14** | **Tue, 01 Dec 2026** | **Phase 6 (A1.2): Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*)** | ✅ Completed | [Day 14 Notes](notes/day_14_2026-12-01.md) |
+| **15** | *Upcoming* | Phase 6 (A1.2): Health, Body Parts, Doctor Visits & The Imperative (*Commands & Advice*) | ⏳ Pending | *Next Session* |
 
 ---
 
@@ -53,7 +54,8 @@
 - [x] **Phase 5 (Part 2):** Speaking in the Past (*Perfekt* Tense with *haben* & *sein*)
 - [x] **Phase 6 (A1.2 Bridge):** Possessive Articles (*mein*, *dein*, *sein*), Family & Describing People
 - [x] **Phase 6 (Part 2):** Weather, Seasons, Clothes & Shopping (*dieser*, *welcher*, Colors)
-- [ ] **Phase 6 (Part 3):** Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*)
+- [x] **Phase 6 (Part 3):** Housing, Rooms, Furniture & Two-Way Prepositions (*in*, *auf*, *an*)
+- [ ] **Phase 6 (Part 4):** Health, Body Parts, Doctor Visits & The Imperative (*Commands & Advice*)
 
 ---
 
@@ -76,5 +78,6 @@ German_Help/
     ├── day_11_2026-11-26.md # Day 11: Speaking in the Past (Perfekt Tense)
     ├── day_12_2026-11-27.md # Day 12: Possessive Articles, Family & Describing People
     ├── day_13_2026-11-28.md # Day 13: Weather, Seasons, Clothes & Shopping
+    ├── day_14_2026-12-01.md # Day 14: Housing, Rooms, Furniture & Two-Way Prepositions
     └── ...                 # Future daily notes
 ```
